@@ -41,18 +41,3 @@
     });
   });
 })();
-
-(function () {
-  const revealItems = document.querySelectorAll(".reveal");
-  if (!revealItems.length) return;
-
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-      if (!entry.isIntersecting) return;
-      entry.target.classList.add("in");
-      observer.unobserve(entry.target);
-    });
-  }, { threshold: 0.08 });
-
-  revealItems.forEach((item) => observer.observe(item));
-})();
