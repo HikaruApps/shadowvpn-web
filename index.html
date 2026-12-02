@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261018-2">
+  <link rel="stylesheet" href="style.css?v=20261202-1">
 </head>
 <body>
   <div class="page-bg" aria-hidden="true">
@@ -37,7 +37,7 @@
   <main>
     <section class="hero frame" id="home">
       <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-      <div class="hero-content reveal">
+      <div class="hero-content">
         <div class="eyebrow">VMESS · VLESS · Hysteria · Reality</div>
         <h1>Свобода в сети <span class="accent">без лишних</span> настроек</h1>
         <p class="hero-lead">ShadowVPN работает через Telegram-бота: выбираете подписку, получаете ссылку, добавляете её в клиент и подключаетесь. Конфигурации обновляются ежедневно.</p>
@@ -48,99 +48,42 @@
         <p class="brand-note"><span>ShadowNet Group</span> · работаем с марта 2026 года</p>
       </div>
 
-      <div class="hero-map reveal" aria-hidden="true">
-        <img src="assets/world-map.svg" alt="" width="1000" height="383">
-        <svg class="map-overlay" viewBox="0 0 1000 383" preserveAspectRatio="xMidYMid meet">
-          <defs>
-            <radialGradient id="glow" cx="50%" cy="50%" r="50%">
-              <stop offset="0" stop-color="#2bf5a4" stop-opacity=".35"/>
-              <stop offset="1" stop-color="#2bf5a4" stop-opacity="0"/>
-            </radialGradient>
-          </defs>
-          <circle cx="640" cy="150" r="230" fill="url(#glow)"/>
-          <g class="routes">
-            <path d="M524 91 Q 560 50 604 68"/>
-            <path d="M524 91 Q 590 160 640 150"/>
-            <path d="M604 68 Q 640 100 640 150"/>
-            <path d="M640 150 Q 780 90 888 123"/>
-            <path d="M640 150 Q 720 220 789 219"/>
-            <path d="M294 109 Q 430 40 524 91"/>
-          </g>
-          <g class="nodes">
-            <circle cx="604" cy="68" r="4"/>
-            <circle cx="514" cy="77" r="3"/>
-            <circle cx="569" cy="55" r="3"/>
-            <circle cx="581" cy="108" r="3"/>
-            <circle cx="714" cy="103" r="3"/>
-            <circle cx="888" cy="123" r="4"/>
-            <circle cx="789" cy="219" r="4"/>
-            <circle cx="294" cy="109" r="4"/>
-            <circle cx="700" cy="40" r="3"/>
-            <circle cx="420" cy="60" r="3"/>
-          </g>
-          <g class="pulses">
-            <circle cx="524" cy="91" r="4"/>
-            <circle cx="888" cy="123" r="4"/>
-            <circle cx="294" cy="109" r="4"/>
-          </g>
+      <div class="hero-map" role="img" aria-label="Карта: основной сервер ShadowVPN находится в Швейцарии">
+        <img src="assets/world-map.svg" alt="" aria-hidden="true" width="1000" height="383">
+        <svg class="map-overlay" aria-hidden="true" viewBox="0 0 1000 383" preserveAspectRatio="xMidYMid meet">
           <g class="device">
-            <rect x="516" y="83" width="16" height="16" transform="rotate(45 524 91)"/>
-            <rect x="520" y="87" width="8" height="8" transform="rotate(45 524 91)"/>
-          </g>
-          <g class="shield">
-            <rect x="590" y="100" width="100" height="100" transform="rotate(45 640 150)"/>
-            <rect x="572" y="82" width="136" height="136" class="shield-outline" transform="rotate(45 640 150)"/>
-            <path d="M628 128 l12 -12 l12 12" class="chev"/>
-            <path d="M628 172 l12 12 l12 -12" class="chev"/>
+            <rect x="510" y="77" width="28" height="28" transform="rotate(45 524 91)"/>
+            <rect x="518" y="85" width="12" height="12" transform="rotate(45 524 91)"/>
           </g>
         </svg>
-        <div class="map-tag device-tag"><b>Швейцария</b><span>main:server</span></div>
-        <div class="map-tag shield-tag">◂ Защищено ▸</div>
+        <div class="map-tag device-tag"><b>Швейцария</b><span>основной сервер</span></div>
       </div>
 
-      <div class="hero-bottom">
-        <dl class="hero-stats" aria-label="Показатели сервиса">
-          <div><dt>99%</dt><dd>uptime SLA</dd></div>
-          <div><dt>0</dt><dd>логов трафика</dd></div>
-          <div><dt>24/7</dt><dd>поддержка</dd></div>
-        </dl>
-        <ul class="proto-list" aria-label="Протоколы">
-          <li>VLESS</li>
-          <li>Reality</li>
-          <li>Hysteria</li>
-          <li>Shadowsocks</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="manifest reveal" aria-label="О сервисе">
-      <span class="quote-mark" aria-hidden="true">“</span>
-      <p><span class="accent">Стабильный доступ к интернету без лишних настроек.</span> Отдельные профили для Wi-Fi и LTE, современные протоколы, собственный DNS и управление подпиской прямо в Telegram.</p>
+      <ul class="hero-facts" aria-label="Коротко о сервисе">
+        <li>Без логов трафика</li>
+        <li>SLA 99% для Team</li>
+        <li>Поддержка 10:00–20:00 МСК</li>
+      </ul>
     </section>
 
     <section class="section" id="advantages">
-      <div class="section-head reveal">
-        <div class="eyebrow">Почему ShadowVPN</div>
+      <div class="section-head">
         <h2>VPN для повседневного доступа, стриминга и работы</h2>
       </div>
       <div class="feature-grid">
-        <article class="feature-card reveal">
-          <span class="feature-mark">01</span>
+        <article class="feature-card">
           <h3>Ежедневные обновления</h3>
           <p>Серверы и конфигурации регулярно обновляются, а подписка автоматически подтягивает изменения в совместимом клиенте.</p>
         </article>
-        <article class="feature-card reveal">
-          <span class="feature-mark">02</span>
+        <article class="feature-card">
           <h3>Wi-Fi и LTE отдельно</h3>
           <p>Разные профили под домашний интернет и мобильные сети. Можно выбрать только нужный тип или взять Premium.</p>
         </article>
-        <article class="feature-card reveal">
-          <span class="feature-mark">03</span>
+        <article class="feature-card">
           <h3>Современные протоколы</h3>
           <p>VLESS, VMESS, Reality, Hysteria и Shadowsocks в одной экосистеме.</p>
         </article>
-        <article class="feature-card reveal">
-          <span class="feature-mark">04</span>
+        <article class="feature-card">
           <h3>Без логов трафика</h3>
           <p>Сервис не хранит историю посещений и содержимое трафика. Управление подпиской остаётся простым и прозрачным.</p>
         </article>
@@ -148,14 +91,12 @@
     </section>
 
     <section class="section plans-section" id="plans">
-      <div class="section-head reveal">
-        <div class="eyebrow">Тарифы</div>
+      <div class="section-head">
         <h2>Выберите подписку ShadowVPN</h2>
       </div>
 
       <div class="plans-grid">
-        <article class="plan-card reveal">
-          <div class="plan-kicker">Standard</div>
+        <article class="plan-card">
           <h3>Standard</h3>
           <p class="plan-price">от 149₽</p>
           <ul>
@@ -173,9 +114,8 @@
           <a class="plan-link" href="https://t.me/NetShadowVPN_bot" target="_blank" rel="noopener">Купить</a>
         </article>
 
-        <article class="plan-card featured reveal">
+        <article class="plan-card featured">
           <div class="plan-badge">Популярный</div>
-          <div class="plan-kicker">Premium</div>
           <h3>Premium</h3>
           <p class="plan-price">от 249₽</p>
           <ul>
@@ -193,9 +133,8 @@
           <a class="plan-link primary" href="https://t.me/NetShadowVPN_bot" target="_blank" rel="noopener">Купить</a>
         </article>
 
-        <article class="plan-card soon reveal">
+        <article class="plan-card soon">
           <div class="plan-badge muted">Soon</div>
-          <div class="plan-kicker">Team</div>
           <h3>Team</h3>
           <p class="plan-price">по согласованию</p>
           <ul>
@@ -208,32 +147,44 @@
           <a class="plan-link" href="https://t.me/NetShadowVPNSupport" target="_blank" rel="noopener">Купить</a>
         </article>
       </div>
+
+      <h3 class="plans-try-title">Попробовать</h3>
+      <div class="plans-try">
+        <article class="try-card">
+          <div class="try-head"><h4>Free</h4><span class="try-price">0₽</span></div>
+          <p>1 устройство, базовые серверы, ограничения по скорости и трафику. Бесплатно и без срока.</p>
+          <a class="plan-link" href="https://t.me/NetShadowVPN_bot" target="_blank" rel="noopener">Получить</a>
+        </article>
+        <article class="try-card">
+          <div class="try-head"><h4>Пробный</h4><span class="try-price">10₽ <small>/ 7 дней</small></span></div>
+          <p>50 ГБ по Wi-Fi, 1 ГБ по LTE, обход белых списков. Торренты запрещены.</p>
+          <a class="plan-link" href="https://t.me/NetShadowVPN_bot" target="_blank" rel="noopener">Купить</a>
+        </article>
+      </div>
     </section>
 
     <section class="section split" id="setup">
-      <div class="split-copy reveal">
-        <div class="eyebrow">Быстрый старт</div>
+      <div class="split-copy">
         <h2>Подключение занимает пару минут</h2>
         <p>Вся покупка и выдача подписки происходит в Telegram. Инструкции подходят для популярных клиентов: Karing, V2RayNG, Shadowrocket, V2RayTun, Happ и других.</p>
-        <a class="btn btn-primary" href="https://t.me/NetShadowVPN_bot" target="_blank" rel="noopener">Начать подключение <i>▸</i></a>
       </div>
       <div class="steps">
-        <article class="step reveal">
+        <article class="step">
           <span>01</span>
           <h3>Откройте бота</h3>
           <p>Перейдите в @NetShadowVPN_bot и выберите нужный тип подписки.</p>
         </article>
-        <article class="step reveal">
+        <article class="step">
           <span>02</span>
           <h3>Оплатите тариф</h3>
           <p>Доступны банковская карта, СБП и криптовалюта.</p>
         </article>
-        <article class="step reveal">
+        <article class="step">
           <span>03</span>
           <h3>Добавьте ссылку</h3>
           <p>Скопируйте подписку в совместимый VPN-клиент.</p>
         </article>
-        <article class="step reveal">
+        <article class="step">
           <span>04</span>
           <h3>Подключайтесь</h3>
           <p>Выберите сервер и пользуйтесь стабильным доступом.</p>
@@ -242,24 +193,23 @@
     </section>
 
     <section class="section faq" id="faq">
-      <div class="section-head reveal">
-        <div class="eyebrow">Вопросы</div>
+      <div class="section-head">
         <h2>Что обычно спрашивают перед покупкой</h2>
       </div>
       <div class="faq-grid">
-        <article class="faq-item reveal">
+        <article class="faq-item">
           <h3>Чем отличаются Wi-Fi и LTE подписки?</h3>
           <p>Wi-Fi профили рассчитаны на домашние и офисные сети, LTE — на мобильных операторов. У каждого типа отдельные лимиты устройств.</p>
         </article>
-        <article class="faq-item reveal">
+        <article class="faq-item">
           <h3>Сколько устройств можно подключить?</h3>
           <p>Standard даёт до 3 устройств Wi-Fi и до 3 устройств LTE. Premium даёт до 6 устройств Wi-Fi и до 6 устройств LTE.</p>
         </article>
-        <article class="faq-item reveal">
+        <article class="faq-item">
           <h3>Какие клиенты поддерживаются?</h3>
           <p>Karing, V2RayNG, Shadowrocket, V2RayTun, Happ, Incy и другие клиенты, которые умеют работать с подписками.</p>
         </article>
-        <article class="faq-item reveal">
+        <article class="faq-item">
           <h3>Где получить поддержку?</h3>
           <p>Поддержка доступна в Telegram через @ShadowVpnSupport_bot. Для Team-тарифа предусмотрен приоритетный контакт.</p>
         </article>
@@ -267,8 +217,7 @@
     </section>
 
     <section class="section dns-section" id="shadowdns">
-      <div class="section-head dns-hero reveal">
-        <div class="eyebrow">ShadowDNS</div>
+      <div class="section-head dns-hero">
         <div class="dns-title-row">
           <h2>ShadowDNS</h2>
           <span class="dns-beta">BETA</span>
@@ -277,8 +226,7 @@
       </div>
 
       <div class="feature-grid dns-grid">
-        <article class="feature-card dns-card reveal">
-          <span class="feature-mark">01</span>
+        <article class="feature-card dns-card">
           <h3>Приватность</h3>
           <ul>
             <li>Не ведём логи DNS-запросов и не сохраняем историю запрашиваемых доменов.</li>
@@ -289,8 +237,7 @@
           </ul>
         </article>
 
-        <article class="feature-card dns-card reveal">
-          <span class="feature-mark">02</span>
+        <article class="feature-card dns-card">
           <h3>Меньше рекламы и слежки</h3>
           <ul>
             <li>Блокировка рекламных доменов на уровне DNS.</li>
@@ -299,8 +246,7 @@
           </ul>
         </article>
 
-        <article class="feature-card dns-card reveal">
-          <span class="feature-mark">03</span>
+        <article class="feature-card dns-card">
           <h3>Производительность</h3>
           <ul>
             <li>Кэширование часто запрашиваемых доменов.</li>
@@ -309,8 +255,7 @@
           </ul>
         </article>
 
-        <article class="feature-card dns-card reveal">
-          <span class="feature-mark">04</span>
+        <article class="feature-card dns-card">
           <h3>Безопасность</h3>
           <ul>
             <li>Поддержка DNSSEC для проверки подлинности DNS-ответов.</li>
@@ -320,9 +265,8 @@
         </article>
       </div>
 
-      <div class="dns-connect reveal">
+      <div class="dns-connect">
         <div class="dns-connect-copy">
-          <div class="eyebrow">Как подключить</div>
           <h3>Используйте ShadowDNS напрямую</h3>
           <p>Выберите подходящий защищённый протокол DNS в настройках устройства, системы или браузера.</p>
         </div>
@@ -338,21 +282,11 @@
         </div>
       </div>
 
-      <div class="dns-beta-note reveal">
-        <span class="dns-beta">BETA</span>
+      <div class="dns-beta-note">
         <p>ShadowDNS пока находится в стадии Beta. Мы экспериментируем с инфраструктурой, фильтрацией и производительностью, поэтому в процессе работы возможны изменения и небольшие проблемы. Будем рады отзывам, найденным багам и предложениям — обратная связь поможет определить, каким ShadowDNS станет после выхода из Beta.</p>
       </div>
     </section>
 
-    <section class="cta-section frame reveal">
-      <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-      <div>
-        <div class="eyebrow">Telegram ecosystem</div>
-        <h2>Готовы подключиться?</h2>
-        <p>Откройте бота, выберите тариф и получите подписку сразу после оплаты.</p>
-      </div>
-      <a class="btn btn-primary" href="https://t.me/NetShadowVPN_bot" target="_blank" rel="noopener">Купить VPN <i>▸</i></a>
-    </section>
   </main>
 
   <footer class="footer">
